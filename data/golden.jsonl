@@ -1,0 +1,15 @@
+﻿{"category":"simple","question":"How many casual leaves per year?","answer":"12 casual leaves per calendar year.","source":["leave_policy.md"],"page":[1]}
+{"category":"simple","question":"How many annual earned leave days are provided?","answer":"18 days per year.","source":["annual_leave_policy.md"],"page":[1]}
+{"category":"simple","question":"How many sick leaves are provided?","answer":"10 sick leaves per year.","source":["sick_leave_policy.md"],"page":[1]}
+{"category":"simple","question":"How many days can earned leave be carried forward?","answer":"Up to 30 days.","source":["annual_leave_policy.md"],"page":[1]}
+{"category":"simple","question":"How many days per week can employees work from home?","answer":"Up to 2 days per week with manager approval.","source":["work_from_home_policy.md"],"page":[1]}
+{"category":"simple","question":"What are the core working hours for remote employees?","answer":"10 AM to 4 PM.","source":["work_from_home_policy.md"],"page":[1]}
+{"category":"simple","question":"When must expense claims be submitted?","answer":"Within 30 days of the expense date.","source":["expense_policy.md"],"page":[1]}
+{"category":"simple","question":"What security method is required for company systems?","answer":"Multi-factor authentication.","source":["security_policy.md"],"page":[1]}
+{"category":"multi_chunk","question":"What are the business travel booking rules and expense reimbursement requirements?","answer":"Travel requires department-head approval before booking and domestic economy class. Expense claims require itemized receipts and manager approval within 30 days.","source":["travel_policy.md","expense_policy.md"],"page":[1,1]}
+{"category":"multi_chunk","question":"Compare annual earned leave and sick leave, including medical certificate requirements.","answer":"Employees receive 18 annual earned leave days and 10 sick leave days. A medical certificate may be requested after more than two consecutive working days.","source":["annual_leave_policy.md","sick_leave_policy.md"],"page":[1,1]}
+{"category":"multi_chunk","question":"How should employees secure company accounts and disclose conflicts of interest?","answer":"Use multi-factor authentication, do not share passwords, and disclose potential conflicts to the Compliance team.","source":["security_policy.md","conduct_policy.md"],"page":[1,1]}
+{"category":"multi_chunk","question":"What approval is needed for a business trip and how should travel costs be claimed?","answer":"Get department-head approval before booking. Submit itemized receipts and manager-approved expense claims within 30 days.","source":["travel_policy.md","expense_policy.md"],"page":[1,1]}
+{"category":"unanswerable","question":"Who won the football world cup?","answer":"I don't have information on that.","source":[],"page":[]}
+{"category":"unanswerable","question":"What is the company office address?","answer":"I don't have information on that.","source":[],"page":[]}
+{"category":"unanswerable","question":"What is the CEO's date of birth?","answer":"I don't have information on that.","source":[],"page":[]}

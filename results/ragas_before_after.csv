@@ -1,0 +1,5 @@
+Metric,Before,After
+faithfulness,,
+answer_relevancy,,
+context_precision,,1.0
+context_recall,0.6333,0.95

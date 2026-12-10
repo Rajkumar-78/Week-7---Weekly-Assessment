@@ -1,0 +1,4 @@
+question,failure_type,expected_sources,retrieved_sources,fix_applied
+What are the business travel booking rules and expense reimbursement requirements?,retrieval failure,travel_policy.md;expense_policy.md,travel_policy.md,"Hybrid BM25 and vector RRF, current-year metadata filter and stricter relevance fallback"
+How should employees secure company accounts and disclose conflicts of interest?,retrieval failure,security_policy.md;conduct_policy.md,conduct_policy.md,"Hybrid BM25 and vector RRF, current-year metadata filter and stricter relevance fallback"
+What approval is needed for a business trip and how should travel costs be claimed?,retrieval failure,travel_policy.md;expense_policy.md,travel_policy.md,"Hybrid BM25 and vector RRF, current-year metadata filter and stricter relevance fallback"

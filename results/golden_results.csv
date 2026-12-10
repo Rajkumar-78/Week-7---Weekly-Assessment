@@ -1,0 +1,76 @@
+category,question,expected_answer,before_answer,after_answer,expected_sources,retrieved_sources,failure_type
+simple,How many casual leaves per year?,12 casual leaves per calendar year.,"The archived policy provided 8 casual leaves per year. This is an outdated historical policy and must not be used for current employee answers. [Source: legacy_leave_policy.md, Page 1]
+Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]
+Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]
+Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]","Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]",leave_policy.md,leave_policy.md,no obvious failure
+simple,How many annual earned leave days are provided?,18 days per year.,"Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]
+# Annual Leave Policy [Source: annual_leave_policy.md, Page 1]
+Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]
+Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]","Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]",annual_leave_policy.md,annual_leave_policy.md,no obvious failure
+simple,How many sick leaves are provided?,10 sick leaves per year.,"Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]
+Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]
+The archived policy provided 8 casual leaves per year. This is an outdated historical policy and must not be used for current employee answers. [Source: legacy_leave_policy.md, Page 1]
+# Sick Leave Policy [Source: sick_leave_policy.md, Page 1]","Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]",sick_leave_policy.md,sick_leave_policy.md,no obvious failure
+simple,How many days can earned leave be carried forward?,Up to 30 days.,"Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]
+Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]
+Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]
+Eligible employees may work from home up to 2 days per week with manager approval. Employees must remain reachable during core working hours from 10 AM to 4 PM. [Source: work_from_home_policy.md, Page 1]","Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]",annual_leave_policy.md,annual_leave_policy.md,no obvious failure
+simple,How many days per week can employees work from home?,Up to 2 days per week with manager approval.,"Eligible employees may work from home up to 2 days per week with manager approval. Employees must remain reachable during core working hours from 10 AM to 4 PM. [Source: work_from_home_policy.md, Page 1]
+# Work From Home Policy [Source: work_from_home_policy.md, Page 1]
+Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]
+Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]","Eligible employees may work from home up to 2 days per week with manager approval. Employees must remain reachable during core working hours from 10 AM to 4 PM. [Source: work_from_home_policy.md, Page 1]",work_from_home_policy.md,work_from_home_policy.md,no obvious failure
+simple,What are the core working hours for remote employees?,10 AM to 4 PM.,"Eligible employees may work from home up to 2 days per week with manager approval. Employees must remain reachable during core working hours from 10 AM to 4 PM. [Source: work_from_home_policy.md, Page 1]
+Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]
+Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]
+Department: HR
+Year: 2025 [Source: annual_leave_policy.md, Page 1]","Eligible employees may work from home up to 2 days per week with manager approval. Employees must remain reachable during core working hours from 10 AM to 4 PM. [Source: work_from_home_policy.md, Page 1]",work_from_home_policy.md,work_from_home_policy.md,no obvious failure
+simple,When must expense claims be submitted?,Within 30 days of the expense date.,"Employees must submit expense claims within 30 days of the expense date. Claims require itemized receipts and manager approval. [Source: expense_policy.md, Page 1]
+# Expense Reimbursement Policy [Source: expense_policy.md, Page 1]
+Business travel must be approved by the department head before booking. Economy class should be used for domestic flights. Original bills are required for reimbursement. [Source: travel_policy.md, Page 1]
+Employees must disclose potential conflicts of interest to the Compliance team. Harassment and retaliation are prohibited and may lead to disciplinary action. [Source: conduct_policy.md, Page 1]","Employees must submit expense claims within 30 days of the expense date. Claims require itemized receipts and manager approval. [Source: expense_policy.md, Page 1]",expense_policy.md,expense_policy.md,no obvious failure
+simple,What security method is required for company systems?,Multi-factor authentication.,"Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents must be reported to the IT help desk immediately. [Source: security_policy.md, Page 1]
+# Information Security Policy [Source: security_policy.md, Page 1]
+Employees must disclose potential conflicts of interest to the Compliance team. Harassment and retaliation are prohibited and may lead to disciplinary action. [Source: conduct_policy.md, Page 1]
+# Work From Home Policy [Source: work_from_home_policy.md, Page 1]","Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents must be reported to the IT help desk immediately. [Source: security_policy.md, Page 1]",security_policy.md,security_policy.md,no obvious failure
+multi_chunk,What are the business travel booking rules and expense reimbursement requirements?,Travel requires department-head approval before booking and domestic economy class. Expense claims require itemized receipts and manager approval within 30 days.,"Business travel must be approved by the department head before booking. Economy class should be used for domestic flights. Original bills are required for reimbursement. [Source: travel_policy.md, Page 1]
+# Expense Reimbursement Policy [Source: expense_policy.md, Page 1]
+# Business Travel Policy [Source: travel_policy.md, Page 1]
+Employees must submit expense claims within 30 days of the expense date. Claims require itemized receipts and manager approval. [Source: expense_policy.md, Page 1]","Business travel must be approved by the department head before booking. Economy class should be used for domestic flights. Original bills are required for reimbursement. [Source: travel_policy.md, Page 1]",travel_policy.md;expense_policy.md,travel_policy.md,retrieval failure
+multi_chunk,"Compare annual earned leave and sick leave, including medical certificate requirements.",Employees receive 18 annual earned leave days and 10 sick leave days. A medical certificate may be requested after more than two consecutive working days.,"Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]
+# Sick Leave Policy [Source: sick_leave_policy.md, Page 1]
+# Annual Leave Policy [Source: annual_leave_policy.md, Page 1]
+Employees receive 12 casual leaves per calendar year. Casual leave should be requested through the HR portal and approved by the reporting manager. [Source: leave_policy.md, Page 1]","Employees receive 10 sick leaves per year. A medical certificate may be requested for sick leave of more than two consecutive working days. [Source: sick_leave_policy.md, Page 1]
+Employees receive 18 days of annual earned leave per year. Unused earned leave may be carried forward up to 30 days, subject to company rules. [Source: annual_leave_policy.md, Page 1]",annual_leave_policy.md;sick_leave_policy.md,annual_leave_policy.md;sick_leave_policy.md,no obvious failure
+multi_chunk,How should employees secure company accounts and disclose conflicts of interest?,"Use multi-factor authentication, do not share passwords, and disclose potential conflicts to the Compliance team.","Employees must disclose potential conflicts of interest to the Compliance team. Harassment and retaliation are prohibited and may lead to disciplinary action. [Source: conduct_policy.md, Page 1]
+Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents must be reported to the IT help desk immediately. [Source: security_policy.md, Page 1]
+# Information Security Policy [Source: security_policy.md, Page 1]
+Employees must submit expense claims within 30 days of the expense date. Claims require itemized receipts and manager approval. [Source: expense_policy.md, Page 1]","Employees must disclose potential conflicts of interest to the Compliance team. Harassment and retaliation are prohibited and may lead to disciplinary action. [Source: conduct_policy.md, Page 1]",security_policy.md;conduct_policy.md,conduct_policy.md,retrieval failure
+multi_chunk,What approval is needed for a business trip and how should travel costs be claimed?,Get department-head approval before booking. Submit itemized receipts and manager-approved expense claims within 30 days.,"Business travel must be approved by the department head before booking. Economy class should be used for domestic flights. Original bills are required for reimbursement. [Source: travel_policy.md, Page 1]
+# Business Travel Policy [Source: travel_policy.md, Page 1]
+# Expense Reimbursement Policy [Source: expense_policy.md, Page 1]
+Employees must submit expense claims within 30 days of the expense date. Claims require itemized receipts and manager approval. [Source: expense_policy.md, Page 1]","# Business Travel Policy [Source: travel_policy.md, Page 1]
+Business travel must be approved by the department head before booking. Economy class should be used for domestic flights. Original bills are required for reimbursement. [Source: travel_policy.md, Page 1]",travel_policy.md;expense_policy.md,travel_policy.md,retrieval failure
+unanswerable,Who won the football world cup?,I don't have information on that.,"Department: IT
+Year: 2025 [Source: security_policy.md, Page 1]
+Department: Finance
+Year: 2025 [Source: expense_policy.md, Page 1]
+Department: Finance
+Year: 2025 [Source: travel_policy.md, Page 1]
+Department: HR
+Year: 2022 [Source: legacy_leave_policy.md, Page 1]",I don't have information on that,,,no obvious failure
+unanswerable,What is the company office address?,I don't have information on that.,"Department: IT
+Year: 2025 [Source: security_policy.md, Page 1]
+Department: Finance
+Year: 2025 [Source: expense_policy.md, Page 1]
+Department: Finance
+Year: 2025 [Source: travel_policy.md, Page 1]
+Department: HR
+Year: 2022 [Source: legacy_leave_policy.md, Page 1]",I don't have information on that,,,no obvious failure
+unanswerable,What is the CEO's date of birth?,I don't have information on that.,"Department: Finance
+Year: 2025 [Source: expense_policy.md, Page 1]
+Department: Finance
+Year: 2025 [Source: travel_policy.md, Page 1]
+Department: HR
+Year: 2025 [Source: annual_leave_policy.md, Page 1]
+Department: HR
+Year: 2025 [Source: leave_policy.md, Page 1]",I don't have information on that,,,no obvious failure
